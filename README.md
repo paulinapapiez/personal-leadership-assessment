@@ -1,8 +1,5 @@
 🧑‍💼 Managerial Competency Self-Assessment
 
-Author: Paulina Papież
-Program: IIE, 2nd Year, Part-time Studies, Semester 1
-
 📊 Test Results
 Competency Area	Score
 Assertiveness & Defense Against Manipulation	77.78%
@@ -14,6 +11,7 @@ Stress & Emotion Management – Emotional Intelligence	33.33%
 Charisma, Influence & Conflict Management	44.24%
 Feedback & Performance Conversations in Practice	49.44%
 Team Management, Leadership & Employee Motivation	31.6%
+
 🤔 Reflection on Results
 
 Alignment with Self-Perception:
